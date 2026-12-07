@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8efe1">
+  <meta name="description" content="一封中式婚礼喜帖。开启喜帖，查看我们的故事、婚礼流程和邀请信息。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="良缘已定 · 中式婚礼邀请函">
+  <title>良缘已定 · 中式婚礼邀请函</title>
+  <link rel="icon" href="assets/art/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="wedding.config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#story-heading">跳到缘起</a>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-envelope" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="1.6"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M9 17.2V5.5l11-2v11.8M9 8l11-2"/><ellipse cx="6.3" cy="17.5" rx="2.7" ry="2.1"/><ellipse cx="17.3" cy="15.6" rx="2.7" ry="2.1"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5m0 6v5h-5m-11-5v5h5"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M19.2 10.1c0 4.8-7.2 10.4-7.2 10.4s-7.2-5.6-7.2-10.4a7.2 7.2 0 1 1 14.4 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3.5v11m-4-4 4 4 4-4M5 15v4a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-4"/></symbol>
+    <symbol id="i-knot" viewBox="0 0 44 32"><path d="M22 5 33 16 22 27 11 16 22 5Zm0 6 5 5-5 5-5-5 5-5ZM16 10h-5a4 4 0 0 1 0-8c3 0 4 3 4 5v4m13-1h5a4 4 0 0 0 0-8c-3 0-4 3-4 5v4M16 22h-5a4 4 0 0 0 0 8c3 0 4-3 4-5v-4m13 1h5a4 4 0 0 1 0 8c-3 0-4-3-4-5v-4"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="masthead wrap">
+      <a class="brand jump" href="#cover" aria-label="喜帖首页"><span class="brand-seal" aria-hidden="true">囍</span><span>婚 礼 喜 帖</span></a>
+      <nav aria-label="喜帖章节">
+        <a class="jump" href="#story">缘起</a>
+        <a class="jump" href="#album">相册</a>
+        <a class="jump" href="#schedule">婚礼安排</a>
+        <a class="jump" href="#invite">赴喜宴</a>
+      </nav>
+      <button id="music-toggle" class="music-button" type="button" aria-label="播放试听音乐" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="#i-note"></use></svg><span id="music-label">试听音乐</span>
+      </button>
+      <audio id="music" preload="none" loop></audio>
+    </div>
+  </header>
+
+  <main>
+    <section id="cover" class="hero wrap" aria-labelledby="cover-heading">
+      <div class="hero-copy">
+        <p class="cover-kicker"><span aria-hidden="true"></span>中式婚礼邀请函<span aria-hidden="true"></span></p>
+        <h1 id="cover-heading" tabindex="-1"><span>良缘已定</span><span>喜结连理</span></h1>
+        <div class="hero-knot" aria-hidden="true"><span></span><svg class="icon"><use href="#i-knot"></use></svg><span></span></div>
+        <p class="hero-names"><span data-config="groomName">〔新郎姓名〕</span><b aria-hidden="true">·</b><span data-config="brideName">〔新娘姓名〕</span></p>
+        <p class="hero-message" data-config="openingMessage">良辰相邀，盼与您共赴喜宴。</p>
+      </div>
+      <div class="hero-illustration" aria-label="中式婚礼插画">
+        <picture class="hall">
+          <source media="(max-width: 640px)" srcset="assets/art/hall-640.webp">
+          <img src="assets/art/hall-1100.webp" width="1100" height="1375" alt="" fetchpriority="high">
+        </picture>
+        <img id="cover-couple" class="cover-couple" src="assets/art/couple.webp" alt="示例插画中的新人身着中式婚服">
+        <span class="art-outline" aria-hidden="true"></span>
+        <span class="art-tag" id="art-tag">新人形象示例</span>
+      </div>
+      <div class="hero-action">
+        <a class="button button-primary jump" href="#story"><svg class="icon" aria-hidden="true"><use href="#i-envelope"></use></svg>开启喜帖</a>
+      </div>
+      <a class="scroll-note jump" href="#story">向下滑动浏览<svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg></a>
+    </section>
+
+    <section id="story" class="chapter story" aria-labelledby="story-heading">
+      <div class="wrap chapter-wrap">
+        <div class="section-heading reveal">
+          <div class="chapter-knot" aria-hidden="true"><svg class="icon"><use href="#i-knot"></use></svg></div>
+          <h2 id="story-heading" tabindex="-1">缘起</h2>
+          <p>从相识，到相守</p>
+        </div>
+        <div id="people" class="people reveal"></div>
+        <details class="letter reveal">
+          <summary>
+            <svg class="icon" aria-hidden="true"><use href="#i-envelope"></use></svg>
+            <span class="letter-closed">展开我们的故事</span><span class="letter-open">收起我们的故事</span>
+            <svg class="icon letter-chevron" aria-hidden="true"><use href="#i-down"></use></svg>
+          </summary>
+          <div id="story-copy" class="letter-copy"></div>
+        </details>
+      </div>
+    </section>
+
+    <section id="album" class="chapter album" aria-labelledby="album-heading">
+      <div class="wrap chapter-wrap">
+        <div class="section-heading reveal">
+          <div class="chapter-knot" aria-hidden="true"><svg class="icon"><use href="#i-knot"></use></svg></div>
+          <h2 id="album-heading" tabindex="-1">甜蜜相册</h2>
+          <p id="album-hint">点按照片放大查看</p>
+        </div>
+        <div id="album-grid" class="album-grid reveal" aria-describedby="album-hint"></div>
+      </div>
+    </section>
+
+    <section id="schedule" class="chapter schedule" aria-labelledby="schedule-heading">
+      <div class="wrap chapter-wrap">
+        <div class="section-heading reveal">
+          <div class="chapter-knot" aria-hidden="true"><svg class="icon"><use href="#i-knot"></use></svg></div>
+          <h2 id="schedule-heading" tabindex="-1">婚礼安排</h2>
+          <p data-config="date">日期待填写</p>
+        </div>
+        <ol id="timeline" class="timeline reveal"></ol>
+      </div>
+    </section>
+
+    <section id="invite" class="chapter closing" aria-labelledby="invite-heading">
+      <div class="wrap chapter-wrap">
+        <div class="invitation reveal">
+          <span class="invitation-seal" aria-hidden="true">囍</span>
+          <h2 id="invite-heading" tabindex="-1">谨呈喜帖</h2>
+          <div class="invitation-message" id="invitation-greeting"></div>
+          <dl id="wedding-details" class="wedding-details"></dl>
+          <p class="invitation-message last-line" data-config="closing"></p>
+          <div class="invite-actions">
+            <span id="map-control"></span>
+            <button id="save-invitation" class="button button-outline" type="button"><svg class="icon" aria-hidden="true"><use href="#i-save"></use></svg>保存邀请信息</button>
+          </div>
+        </div>
+        <a class="back-top jump" href="#cover"><svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg>回到喜帖封面</a>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="photo-caption">
+    <div class="lightbox">
+      <button id="gallery-close" class="icon-button dialog-close" type="button" aria-label="关闭相册" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+      <div class="lightbox-image"><img id="photo-full" alt=""></div>
+      <div class="lightbox-tools">
+        <button id="gallery-prev" class="icon-button" type="button" aria-label="上一张"><svg class="icon" aria-hidden="true"><use href="#i-left"></use></svg></button>
+        <div aria-live="polite" aria-atomic="true"><p id="photo-caption"></p><p id="photo-count"></p></div>
+        <button id="gallery-next" class="icon-button" type="button" aria-label="下一张"><svg class="icon" aria-hidden="true"><use href="#i-right"></use></svg></button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="save-dialog" class="save-dialog" aria-labelledby="save-heading">
+    <div class="save-panel">
+      <button id="save-close" class="icon-button dialog-close" type="button" aria-label="关闭保存面板"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+      <h2 id="save-heading">保存邀请信息</h2>
+      <label class="sr-only" for="invitation-text">婚礼邀请信息，可选中文字复制</label>
+      <textarea id="invitation-text" rows="7" readonly></textarea>
+      <div class="save-actions">
+        <button id="copy-invitation" class="button button-primary" type="button">复制信息</button>
+        <button id="download-invitation" class="button button-outline" type="button">下载文本</button>
+      </div>
+      <p id="save-status" role="status"></p>
+    </div>
+  </dialog>
+  <p id="notice" class="notice" role="status" aria-live="polite" aria-atomic="true"></p>
+  <noscript><p class="noscript">开启浏览器的 JavaScript 后即可查看完整喜帖。</p></noscript>
+</body>
+</html>
